@@ -1,0 +1,25 @@
+# Compiled Java Class Files
+*.class
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.zip
+
+# VS Code Specific Files & Folders
+.vscode/
+*.code-workspace
+
+# Java Extension Pack / Language Server cache
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+bin/
+bin
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
